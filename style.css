@@ -1,0 +1,130 @@
+body{
+    background-image: linear-gradient(
+        rgb(59, 88, 93),
+        rgb(29, 40, 42)
+    );
+    height: 100vh;
+    color: white;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+button{
+    background-color: inherit;
+    color: inherit;
+    border: none;
+}
+
+#titulo-music{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin: 3em 0em 1em 0em;
+}
+
+#button-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.button{
+    font-size: 1.5em;
+    cursor: pointer;
+}
+
+#volumeup{
+    display: flex;
+    flex-direction: row;
+    font-size: 1.5em;
+    justify-content: space-evenly;
+    margin-left: 6.5em;
+}
+
+#volumedown{
+    display: flex;
+    flex-direction: row;
+    font-size: 1.8em;
+}
+
+.button-navigate{
+    font-size: 3em;
+}
+
+.button-biggest{
+    font-size: 3.7em;
+}
+
+#capa{
+    width: 450px;
+    height: 450px;
+    border-style: solid;
+    border-color: black;
+    border-radius: 15px;
+}
+
+#playlist{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin: 1em 0em 2em 0em;
+    background: linear-gradient(to right, #6666ff, #0099ff , #00ff00, #ff3399, #6666ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: rainbow_animation 6s ease-in-out infinite;
+    background-size: 400% 100%;
+    font-size: 1.5em;
+}
+
+@keyframes rainbow_animation {
+    0%,100% {
+        background-position: 0 0;
+    }
+
+    50% {
+        background-position: 100% 0;
+    }
+}
+
+#song-name{
+    font-size: 1.5em;
+    font-weight: bolder;
+}
+
+.light-color{
+    color: rgb(139,153,156);
+}
+
+#progress-bar{
+    background-color: rgb(139,153,156);
+    height: 4px;
+    width: 100%;
+    border-radius: 20px;
+    margin-bottom: 1em;
+    cursor: pointer;
+}
+
+#current-progress{
+    --progress: 0%;
+    background-color: white;
+    height: inherit;
+    width: var(--progress);
+    border-radius: inherit;
+}
+
+#progress-container{
+    padding-bottom: 0.5em;
+}
+
+.button-active{
+    color: rgb(28, 226, 54);
+}
+
+.likebutton-active{
+    color: rgb(28, 226, 54);
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Spotify</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+        <link rel="stylesheet" href="style.css">
+        <link rel="shortcut icon" href="images/spotifyIcon.png" type="image/x-icon">
+    </head>
+    <body>
+        <div class="music-container">
+            <h4 id="playlist">Playlist Rock</h4>
+            <img id="capa" alt="DiscoCapa.">
+            <audio id="musica"></audio>
+        <div id ="titulo-music">
+            <div id="song-info">
+                <div id="song-name">Nome da musica</div>
+                <div id="band-name" class="light-color">Nome da banda</div>
+            </div>
+            <button id="volumeup" class="button"><i class="bi bi-volume-up-fill"></i></button>
+            <button id="volumedown" class="button"><i class="bi bi-volume-down-fill"></i></button>
+            <button id="like" class="button light-color"><i class="bi bi-heart"></i></button>
+        </div>
+        <div id="progress-container">
+            <div id="progress-bar">
+                <div id="current-progress"> 
+                </div>
+            </div>
+        </div>
+        <div id="button-container">
+            <button id="shuffle" class="button"><i class="bi bi-shuffle"></i></button>
+            <button id="previous" class="button button-navigate"><i class="bi bi-skip-start-fill"></i></button>
+            <button id="play" class="button button-biggest"><i class="bi bi-play-circle-fill"></i></button>
+            <button id="next" class="button button-navigate"><i class="bi bi-skip-end-fill"></i></button>
+            <button id="repeat" class="button"><i class="bi bi-repeat"></i></button>   
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
